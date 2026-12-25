@@ -23,7 +23,7 @@ export default function Landing() {
     <>
       <Sheet file="01 / 07" right={['Master cybersecurity', `Checked ${SITE.checked}`]} className="hero">
         <Slash>Free courses</Slash>
-        <h1 className="display"><em>{courses.length} free</em> cybersecurity courses</h1>
+        <h1 className="display"><em>{courses.length} free</em> cybersecurity <br />courses</h1>
         <div className="hero-row">
           <div>
             <p className="lead">From <b>Cisco, IBM, Fortinet, Harvard</b> and <b>freeCodeCamp.</b> Real skills, honest reviews, zero dollars.</p>
